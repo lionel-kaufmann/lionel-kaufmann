@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Lionel Kaufmann 👋
 
-<!--
-**lionel-kaufmann/lionel-kaufmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an independent developer focused on creating high-performance, minimalist digital experiences. I believe in the **KISS** principle: Keep It Simple, Stupid.
 
-Here are some ideas to get you started:
+### What I'm working on
+Currently building **lkmail.me**, a modern digital identity, personal portfolio, and blog engineered to maximize E-E-A-T and lightning-fast performance at the edge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+* Next.js 16 / React 19
+* TypeScript
+* Tailwind CSS v4
+* Cloudflare Workers / Pages
+
+### Connect with me
+* 🌐 [lkmail.me](https://lkmail.me)
